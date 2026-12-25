@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# ArcGIS Pro 运行时产物
+output/
+scratch/
+in_memory/
+*.gdb/
+*.lock
+*.sr.lock
+*.aux.xml
+*.ovr
+*.tfw
+*.pyt.xml
+*.tif.xml
+*.vat.cpg
+*.vat.dbf
+*.atx
+
+# 打包与临时
+dist/
+*.zip
+*.7z
+_sam_job.json
+_sam_result.json
+_sam_masks/
+
+# 本地环境
+.venv/
+venv/
+.env
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.docx
