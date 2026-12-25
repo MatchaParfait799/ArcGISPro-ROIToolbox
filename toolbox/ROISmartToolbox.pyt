@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-ROISmartToolbox.pyt —— ROI 智能采集与精修工具箱（ArcGIS Pro Python Toolbox）
+ROISmartToolbox.pyt —— ROI 智能采集与应用工具箱（ArcGIS Pro Python Toolbox）
 
 """
 import os
@@ -26,7 +26,7 @@ import roi_calib as CAL          # noqa: E402
 # ==========================================================================
 class Toolbox(object):
     def __init__(self):
-        self.label = "ROI 智能采集与精修工具箱"
+        self.label = "ROI 智能采集与应用工具箱"
         self.alias = "roismart"
         self.description = (
             "面向遥感影像的感兴趣区（ROI）采集、诊断与应用工具箱，"

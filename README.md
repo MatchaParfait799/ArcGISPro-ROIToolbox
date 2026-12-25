@@ -1,4 +1,4 @@
-# ROI 智能采集与精修工具箱
+# ROI 智能采集与应用工具箱
 
 基于 ArcPy 的 ArcGIS Pro Python 工具箱（`.pyt`），面向遥感影像提供 ROI（感兴趣区）的**采集、统计诊断与批量应用**。在 ArcGIS Pro 3.7 实测通过，Basic 许可即可使用，仅依赖 numpy。
 
