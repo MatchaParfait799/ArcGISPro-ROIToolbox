@@ -16,7 +16,7 @@
 以下为文件包含内容：
 
 ```
-ROI_Smart_Toolkit\
+ArcGISPro-ROIToolbox\
 ├── toolbox\
 │ ├── ROISmartToolbox.pyt ← 工具箱入口（在 Pro 里添加这个文件）
 │ ├── modules\ ← 必须与 .pyt 同级
@@ -24,15 +24,15 @@ ROI_Smart_Toolkit\
 │ │ ├── roi_algo.py
 │ │ ├── roi_iotools.py
 │ │ └── roi_calib.py
-│ └── worker\sam_refine_worker.py
-├── sample_data\
-├── tests\ ← 示例数据生成与自动化测试
-└── docs\ ← 文档
+├── sample_data\ ← 三景 Landsat 示例影像
+├── docs\ ← 文档与配图
+├── README.md
+└── LICENSE
 ```
 
 ### 2.2 添加到 ArcGIS Pro
 
-1. 把上面的 ROI_Smart_Toolkit 文件夹整体放到纯英文路径下（如 D:\Tools\）。
+1. 把仓库根目录整体放到纯英文路径下（如 D:\Tools\ArcGISPro-ROIToolbox\）。
 
 2. 启动 ArcGIS Pro，新建或打开一个工程。
 

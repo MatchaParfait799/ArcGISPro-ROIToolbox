@@ -1,6 +1,6 @@
 # ROI 智能采集与精修工具箱
 
-基于 ArcPy 的 ArcGIS Pro Python 工具箱（`.pyt`），面向遥感影像提供 ROI（感兴趣区）的**采集、统计诊断、批量应用与 SAM 精修**。在 ArcGIS Pro 3.7 实测通过，Basic 许可即可使用，仅依赖 numpy。
+基于 ArcPy 的 ArcGIS Pro Python 工具箱（`.pyt`），面向遥感影像提供 ROI（感兴趣区）的**采集、统计诊断与批量应用**。在 ArcGIS Pro 3.7 实测通过，Basic 许可即可使用，仅依赖 numpy。
 
 ## 功能
 
@@ -17,9 +17,9 @@
 ## 仓库结构
 
 ```text
-ROI_Smart_Toolkit/
+ArcGISPro-ROIToolbox/
 ├── toolbox/
-│   ├── ROISmartToolbox.pyt     工具箱入口（6 个工具）
+│   ├── ROISmartToolbox.pyt     工具箱入口（5 个工具）
 │   └── modules/                算法、I/O、定标识别、公共层（须与 .pyt 同级）
 ├── sample_data/                三景 Landsat 示例影像
 ├── docs/                       开发文档、操作文档、部署教程及配图
@@ -30,7 +30,7 @@ ROI_Smart_Toolkit/
 ## 快速开始
 
 1. ArcGIS Pro → 目录窗格 → 工具箱 → 右键「添加工具箱」→ 选择 `toolbox/ROISmartToolbox.pyt`。
-2. 展开工具箱，应看到 6 个工具（`toolbox/modules` 必须与 `.pyt` 保持同级）。
+2. 展开工具箱，应看到 5 个工具（`toolbox/modules` 必须与 `.pyt` 保持同级）。
 3. 将 `sample_data/` 中的影像拖入地图，按 [操作文档](docs/ROI工具箱_操作文档.md) 逐步执行。
 
 ## 示例数据
@@ -53,8 +53,7 @@ ROI_Smart_Toolkit/
 
 - ArcGIS Pro 3.3 及以上（实测 3.7；仅支持 Windows）
 - Basic 及以上许可，无需扩展模块
-- 仅使用 numpy
-- 工具 6 额外需要独立 Python 环境（PyTorch、segment-geospatial）与本地 SAM 权重，推理部分未在本仓库附带数据上验证
+- 仅使用 numpy（Pro 自带）
 
 ## 已知局限
 

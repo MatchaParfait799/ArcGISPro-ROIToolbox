@@ -2,9 +2,9 @@
 
 ## 一、 操作前的数据处理
 
-1. 新建「地图」工程，工程与所有输出目录放在纯英文路径，避免中文路径导致工具报错。
+1. 新建「地图」工程，工程与所有输出目录放在纯英文路径，避免中文路径导致工具报错。下文以自建的 `output/` 目录存放全部输出产物。
 
-2. 把文件夹“SampleData\Landsat9_密云水库_20240923” 下的 .tif 文件拖入地图。
+2. 把 `sample_data/L9_20240923_MiyunReservoir_B2345_UTM50N_30m.tif` 拖入地图。
 
 3. 地图坐标系：本示例影像自带 WGS 1984 UTM Zone 50N，不需要投影或定义投影。
 
@@ -18,7 +18,7 @@
 
 ![](images/操作文档/media/image3.png)
 
-图 1-2　输入数据与输出目录结构：SampleData 存原始影像，output 存全部产物
+图 1-2　输入数据与输出目录结构：仓库 sample_data 存原始影像，output 存全部产物
 
 ## 二、工具箱的使用与操作步骤
 
@@ -40,7 +40,7 @@
 
 | 参数 | 填写 |
 | --- | --- |
-| 输入影像 | SampleData\Landsat9_密云水库_20240923\L9_20240923_MiyunReservoir_B2345_UTM50N_30m.tif |
+| 输入影像 | sample_data\L9_20240923_MiyunReservoir_B2345_UTM50N_30m.tif |
 | 输出 ROI 要素类 | output\ROI_Work.gdb\ROI_Miyun |
 | 覆盖已存在的 ROI 要素类 | 勾选 |
 | 自检报告 | output\report_miyun.txt |
@@ -207,7 +207,7 @@
 
 > **【注意】**SystemError: insertRow … returned NULL without setting an exception —— 样本统计表被写进了普通文件夹（.dbf）。把输出改为 output\ROI_Work.gdb\ROI_ClassSamples，或使用会自动重定向到 .gdb 的版本。
 >
-> 输出文件夹：纯英文路径，且不要指向 SampleData，避免污染原始数据。
+> 输出文件夹：纯英文路径，且不要指向 sample_data，避免污染原始数据。
 >
 > 操作类型：三种产物对应三种用途，见下表。
 >
